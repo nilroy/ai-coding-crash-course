@@ -8,3 +8,4 @@ cd "${workspace_folder}" || exit 1
 # npm install
 # npm run db:migrate
 # npm run db:seed
+# npm run request-logger
